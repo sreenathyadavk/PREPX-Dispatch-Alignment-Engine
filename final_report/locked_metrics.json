@@ -1,0 +1,18 @@
+{
+    "Baseline RMSE": 3.94,
+    "PREPX RMSE": 4.26,
+    "RMSE Improvement": -0.32,
+    "Wait Time Reduction (%)": 30.16,
+    "Baseline ETA P50 (m)": 2.4,
+    "PREPX ETA P50 (m)": 2.6,
+    "P50 Improvement (m)": -0.2,
+    "Baseline ETA P90 (m)": 6.4,
+    "PREPX ETA P90 (m)": 7.1,
+    "P90 Improvement (m)": -0.7,
+    "Hours Saved / 1M Orders": "7,559",
+    "Net Gain Scenario A (\u20b95 Idle / \u20b92 ETA)": "\u20b92,020,410",
+    "Net Gain Scenario B (\u20b94 Idle / \u20b93 ETA)": "\u20b91,443,298",
+    "Net Gain Scenario C (\u20b93 Idle / \u20b93 ETA)": "\u20b9989,779",
+    "Mean Latency (ms)": "0.001971",
+    "P95 Latency (ms)": "0.001940"
+}

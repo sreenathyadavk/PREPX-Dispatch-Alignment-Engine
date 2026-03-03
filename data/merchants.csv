@@ -1,0 +1,101 @@
+merchant_id,geo_zone,behavioral_type,base_prep_time_minutes,prep_variance_minutes,rush_sensitivity_factor
+M001,Zone_Central,Honest,8,1.47,1.02
+M002,Zone_South,Early marker,13,5.12,1.01
+M003,Zone_West,Early marker,12,4.2,1.01
+M004,Zone_East,Honest,10,2.37,1.24
+M005,Zone_North,Honest,12,3.58,1.2
+M006,Zone_South,Honest,13,3.85,1.29
+M007,Zone_East,Honest,15,2.83,1.25
+M008,Zone_South,Rush-sensitive,8,3.78,2.2
+M009,Zone_West,Rider-triggered marker,13,3.09,1.25
+M010,Zone_West,Rush-sensitive,6,5.68,2.14
+M011,Zone_South,Honest,8,1.81,1.25
+M012,Zone_Central,Rush-sensitive,6,4.82,1.85
+M013,Zone_North,High variance chaotic,9,6.03,1.24
+M014,Zone_South,Early marker,14,5.37,1.18
+M015,Zone_Central,Honest,6,1.19,1.09
+M016,Zone_North,Early marker,16,4.91,1.27
+M017,Zone_South,Honest,8,1.77,1.01
+M018,Zone_North,Honest,15,1.32,1.01
+M019,Zone_East,Honest,16,1.75,1.12
+M020,Zone_East,Honest,12,3.83,1.18
+M021,Zone_East,Honest,16,3.41,1.06
+M022,Zone_North,Honest,13,1.37,1.11
+M023,Zone_Central,Honest,7,1.49,1.16
+M024,Zone_East,Early marker,8,3.81,1.07
+M025,Zone_West,Honest,20,2.09,1.29
+M026,Zone_Central,Honest,13,3.09,1.21
+M027,Zone_Central,Honest,12,2.51,1.02
+M028,Zone_Central,Honest,10,2.9,1.2
+M029,Zone_Central,Rider-triggered marker,17,3.71,1.22
+M030,Zone_North,Early marker,15,4.9,1.16
+M031,Zone_West,Honest,20,3.58,1.1
+M032,Zone_West,Honest,12,2.54,1.07
+M033,Zone_North,Rush-sensitive,14,5.51,2.21
+M034,Zone_East,Honest,5,3.77,1.26
+M035,Zone_Central,Honest,5,3.99,1.29
+M036,Zone_East,Rush-sensitive,12,4.9,1.91
+M037,Zone_West,Early marker,12,4.21,1.27
+M038,Zone_West,Honest,12,1.48,1.27
+M039,Zone_South,Rider-triggered marker,14,5.92,1.09
+M040,Zone_West,Rider-triggered marker,11,4.35,1.3
+M041,Zone_East,Early marker,9,5.24,1.19
+M042,Zone_East,Early marker,7,4.7,1.03
+M043,Zone_East,Early marker,14,5.94,1.15
+M044,Zone_North,Rider-triggered marker,6,4.05,1.19
+M045,Zone_North,Honest,8,1.07,1.19
+M046,Zone_East,Rush-sensitive,16,4.41,1.85
+M047,Zone_West,Early marker,11,4.66,1.17
+M048,Zone_North,Rush-sensitive,13,3.88,1.95
+M049,Zone_South,Honest,13,3.81,1.21
+M050,Zone_East,Early marker,7,5.97,1.04
+M051,Zone_Central,Honest,16,1.41,1.21
+M052,Zone_Central,Honest,10,2.26,1.08
+M053,Zone_South,Honest,10,3.66,1.01
+M054,Zone_North,Honest,11,2.73,1.01
+M055,Zone_East,Honest,10,1.12,1.09
+M056,Zone_West,Honest,14,2.57,1.23
+M057,Zone_East,Rush-sensitive,17,3.58,1.97
+M058,Zone_West,Early marker,11,5.18,1.29
+M059,Zone_South,Early marker,12,4.3,1.22
+M060,Zone_North,Honest,10,3.89,1.25
+M061,Zone_Central,Early marker,6,3.28,1.05
+M062,Zone_Central,Honest,11,3.86,1.22
+M063,Zone_North,Early marker,6,4.07,1.23
+M064,Zone_West,Honest,10,1.28,1.03
+M065,Zone_South,Honest,10,2.39,1.19
+M066,Zone_South,Early marker,16,4.91,1.01
+M067,Zone_South,Early marker,17,4.98,1.05
+M068,Zone_West,Honest,12,2.76,1.28
+M069,Zone_East,Honest,10,2.64,1.28
+M070,Zone_Central,High variance chaotic,20,9.91,1.06
+M071,Zone_South,Honest,13,1.21,1.1
+M072,Zone_West,Early marker,10,4.02,1.08
+M073,Zone_Central,Early marker,14,3.12,1.13
+M074,Zone_East,Honest,11,1.53,1.23
+M075,Zone_Central,Rush-sensitive,5,5.33,1.91
+M076,Zone_East,Honest,7,3.04,1.22
+M077,Zone_East,Honest,12,3.48,1.1
+M078,Zone_East,Honest,16,1.16,1.29
+M079,Zone_Central,Honest,13,3.85,1.17
+M080,Zone_Central,Honest,11,2.81,1.17
+M081,Zone_South,High variance chaotic,14,6.55,1.15
+M082,Zone_South,Rider-triggered marker,15,5.66,1.11
+M083,Zone_Central,Rush-sensitive,16,5.6,2.35
+M084,Zone_South,Honest,14,2.19,1.27
+M085,Zone_North,Honest,6,3.44,1.28
+M086,Zone_East,Rider-triggered marker,6,4.05,1.21
+M087,Zone_East,High variance chaotic,5,11.44,1.03
+M088,Zone_West,Honest,18,2.22,1.17
+M089,Zone_North,Honest,13,3.24,1.18
+M090,Zone_Central,Honest,9,1.86,1.26
+M091,Zone_West,Rush-sensitive,13,3.22,2.1
+M092,Zone_North,Honest,12,1.5,1.07
+M093,Zone_West,Early marker,15,3.14,1.08
+M094,Zone_West,Honest,13,2.01,1.05
+M095,Zone_East,Rider-triggered marker,16,3.23,1.29
+M096,Zone_West,Early marker,5,4.61,1.09
+M097,Zone_East,Early marker,9,3.23,1.28
+M098,Zone_South,Early marker,10,4.84,1.13
+M099,Zone_North,Rider-triggered marker,11,5.33,1.14
+M100,Zone_East,Honest,7,3.25,1.12

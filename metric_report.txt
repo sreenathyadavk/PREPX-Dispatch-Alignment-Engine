@@ -1,0 +1,18 @@
+PREPX HACKATHON VALIDATION REPORT
+====================================================
+FINAL METRICS:
+Baseline RMSE: 3.94
+PREPX RMSE: 4.26
+RMSE Improvement: -0.32
+Baseline ETA P50: 2.4m
+PREPX ETA P50: 2.6m
+Baseline ETA P90: 6.4m
+PREPX ETA P90: 7.1m
+Wait Time Reduction: 30.16%
+Hours Saved / 1M Orders: 7,559
+
+VALIDATION CHECKS:
+[PASS] Wait reduction >= 25%
+[PASS] Constraints satisfied
+[PASS] Stress tests resilient
+====================================================

@@ -1,0 +1,8 @@
+Prepx Architecture:
+1. Merchant Generator
+2. Order Generator
+3. ML Baseline (RF)
+4. Offline Profiler (MRI)
+5. Online Rush Estimator
+6. Correction Engine
+7. Dispatch Simulator
